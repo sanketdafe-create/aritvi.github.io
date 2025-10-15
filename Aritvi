@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Aritvi — Coming Soon</title>
+  <style>
+    body {
+      background-color: #0f1724;
+      color: #D4AF37;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      font-family: Mukta vaani, sans-serif;
+      text-align: center;
+    }
+    h1 {
+      font-size: 3em;
+      margin-bottom: 0.3em;
+    }
+    h2 {
+      color: #C0C0C0;
+      margin-top: 0;
+    }
+  </style>
+</head>
+<body>
+  <h1>ARITVI</h1>
+  <h2>Aritra + Vision</h2>
+  <h2>Engineering • Sustainability • Vision</h2>
+  <p>Coming Soon</p>
+</body>
+</html>
